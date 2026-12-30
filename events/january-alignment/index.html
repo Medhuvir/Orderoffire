@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!--
+  ORDER OF FIRE — JANUARY ALIGNMENT (Eastern Ascendants)
+  A short single-event page built on the shared events template
+  (../events.css, ../hero.js). Standalone: its only outbound link is orderoffire.com. The house address and door code are
+  deliberately left off this public page.
+-->
+<title>January Alignment · Eastern Ascendants · The Order Of Fire</title>
+<meta name="description" content="January Alignment: a weekend for the Eastern Ascendants in Fort Hill, PA, January 22–24, 2027.">
+<meta property="og:title" content="January Alignment · Eastern Ascendants">
+<meta property="og:description" content="A weekend in the Laurel Highlands, January 22–24, 2027.">
+<meta property="og:image" content="../assets/ritual/torch-valley.jpg">
+<meta name="theme-color" content="#150c05">
+<link rel="icon" href="../../images/favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://use.typekit.net/nat2szh.css">
+<link rel="stylesheet" href="../events.css">
+<link rel="stylesheet" href="../../css/reading-type.css">
+<script type="importmap">
+{
+  "imports": {
+    "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+    "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+  }
+}
+</script>
+<style>
+  .weekend .gather { min-height: 250px; }
+  .weekend .gather .date { margin-top: 0; }
+  .weekend .gather h3 { margin-top: auto; padding-top: 40px; }
+  .weekend { position: relative; overflow: hidden; }
+  .weekend .wrap { position: relative; z-index: 1; }
+  .weekend-glyph { position: absolute; right: -6vw; top: 40px; width: min(52vw, 640px); opacity: 0.06; pointer-events: none; animation: glyph-turn 120s linear infinite; }
+  @keyframes glyph-turn { to { transform: rotate(360deg); } }
+  .gathering-welcome { margin-top: 34px; font-family: var(--display); font-size: clamp(26px, 2.6vw, 36px); letter-spacing: 0.06em; text-transform: uppercase; color: var(--gilded); }
+  .call-photo { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0.55; z-index: 0; }
+  @media (prefers-reduced-motion: reduce) { .weekend-glyph { animation: none; } }
+  .align-facts { grid-template-columns: repeat(3, 1fr); }
+  @media (max-width: 980px) { .weekend .gather-grid { grid-template-columns: repeat(2, 1fr); } }
+  @media (max-width: 720px) { .weekend .gather-grid, .align-facts { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+
+<nav class="topnav" aria-label="Primary">
+  <a href="#top" class="nav-brand">
+    <img src="../../images/order-of-fire-mark-earth.svg" alt="">
+    <span>The Order Of Fire</span>
+  </a>
+  <button class="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="navLinks"><span></span><span></span><span></span></button>
+  <div class="nav-links" id="navLinks">
+    <a href="#gathering">The Gathering</a>
+    <a href="#weekend">The Weekend</a>
+    <a href="#details">Details</a>
+    <a href="https://orderoffire.com/">Order Of Fire ↗</a>
+  </div>
+</nav>
+
+<!-- ============ HERO ============ -->
+<header class="hero" id="top" data-oof-hero data-model="../assets/emblem.glb">
+  <canvas class="hero-canvas" aria-hidden="true"></canvas>
+  <img class="hero-fallback" src="../../images/archetypes/father-dark.png" alt="">
+  <div class="hero-shade"></div>
+
+  <div class="hero-content">
+    <div class="hero-eyebrow rise d1">
+      <span class="dot"></span>
+      <span class="label">Eastern Ascendants · A Weekend Gathering</span>
+    </div>
+    <h1 class="hero-title rise d2">January <span class="gild">Alignment</span></h1>
+    <div class="hero-meta rise d3">
+      <span>Jan 22–24, 2027</span>
+      <span>Fort Hill, PA</span>
+      <span>Laurel Highlands</span>
+    </div>
+    <div class="hero-actions rise d4">
+      <a href="#weekend" class="btn btn-fire">The Weekend <span class="arrow">→</span></a>
+      <a href="#details" class="btn btn-ghost">Details</a>
+    </div>
+  </div>
+
+  <svg class="scroll-cue" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+    <path d="M4 8 L12 16 L20 8" stroke="#E3BB63" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </svg>
+</header>
+
+<!-- ============ THE GATHERING ============ -->
+<section id="gathering" class="gathering">
+  <div class="wrap">
+    <div class="kicker reveal"><span class="num">01</span><div class="rule"></div><span class="label">The Gathering</span></div>
+    <h2 class="section-title reveal r1">Unity Is Our Strength</h2>
+    <p class="section-sub reveal r2">The Eastern Ascendants will be gathering in January of the new year to partake in a weekend of Solar resetting.</p>
+    <p class="section-sub reveal r3">While the north is cold and dark, the First Men will bring the light and flame.</p>
+    <p class="gathering-welcome reveal r4">All First Men are welcome.</p>
+  </div>
+</section>
+
+<!-- ============ THE WEEKEND ============ -->
+<section id="weekend" class="gatherings weekend">
+  <img class="weekend-glyph" src="../../images/glyphs/solos-gilded.svg" alt="" aria-hidden="true">
+  <div class="wrap">
+    <div class="kicker reveal"><span class="num">02</span><div class="rule"></div><span class="label">The Weekend</span></div>
+    <h2 class="section-title reveal r1">Two Days in the Highlands</h2>
+    <div class="gather-grid">
+      <div class="gather reveal r1"><span class="date">I</span><h3>Die Hard</h3><p>Friday night, by the fire.</p></div>
+      <div class="gather reveal r2"><span class="date">II</span><h3>Caffeine</h3><p>Strong coffee and cold mornings.</p></div>
+      <div class="gather reveal r3"><span class="date">III</span><h3>Hiking &amp; Rucking</h3><p>Weighted miles on the GAP Trail and the trail out back.</p></div>
+      <div class="gather reveal r1"><span class="date">IV</span><h3>Warhammer</h3><p>Painted armies, dice and a long game.</p></div>
+      <div class="gather reveal r2"><span class="date">V</span><h3>Dry Fire &amp; Firearms</h3><p>Fundamentals, drills and safe handling.</p></div>
+      <div class="gather reveal r3"><span class="date">VI</span><h3>Steaks &amp; Cigars</h3><p>Fire-cooked steaks, then cigars outside under the trees.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PHOTO BAND ============ -->
+<section class="photo-band" aria-label="Men of the Order raising torches at dusk">
+  <img class="photo-band-img" src="../assets/ritual/torch-valley.jpg" alt="Men of the Order in silhouette raising torches at dusk">
+  <div class="photo-band-shade"></div>
+  <div class="wrap">
+    <blockquote class="reveal">
+      <p>Men of the Earth, looking forever upward.</p>
+      <cite class="label">Stay Solar</cite>
+    </blockquote>
+  </div>
+</section>
+
+<!-- ============ DETAILS ============ -->
+<section id="details">
+  <div class="wrap">
+    <div class="kicker reveal"><span class="num">03</span><div class="rule"></div><span class="label">Details</span></div>
+    <h2 class="section-title reveal r1">Where &amp; When</h2>
+    <div class="facts align-facts">
+      <div class="fact reveal r1"><span class="label">When</span><p>Jan 22–24<small>Arrive Friday 4 PM · Depart Sunday 10 AM</small></p></div>
+      <div class="fact reveal r2"><span class="label">Where</span><p>Fort Hill, PA<small>A house in the trees, by the Casselman River</small></p></div>
+      <div class="fact reveal r3"><span class="label">Who</span><p>The First Men<small>Hosted by Medhuvir &amp; Demoritus</small></p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CALL ============ -->
+<section class="call">
+  <img class="call-photo" src="../assets/ritual/sun-cross.jpg" alt="" aria-hidden="true">
+  <div class="call-shade"></div>
+  <div class="wrap">
+    <img class="seal reveal" src="../../images/order-of-fire-mark-gilded.svg" alt="">
+    <h2 class="reveal r1">Stay Solar</h2>
+    <p class="reveal r2">The address goes to the men who are coming.</p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <a href="https://orderoffire.com/" class="nav-brand">
+      <img src="../../images/order-of-fire-mark-gilded.svg" alt="" style="filter:none">
+      <span>The Order Of Fire</span>
+    </a>
+    <nav aria-label="Footer">
+      <a href="https://orderoffire.com/">orderoffire.com</a>
+    </nav>
+    <small>© 2026 Jack Donovan and The Order of Fire</small>
+  </div>
+</footer>
+
+<script src="../page.js"></script>
+<script type="module" src="../hero.js"></script>
+</body>
+</html>
