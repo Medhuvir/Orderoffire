@@ -41,9 +41,15 @@
   .gathering-welcome { margin-top: 34px; font-family: var(--display); font-size: clamp(26px, 2.6vw, 36px); letter-spacing: 0.06em; text-transform: uppercase; color: var(--gilded); }
   .call-photo { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0.55; z-index: 0; }
   @media (prefers-reduced-motion: reduce) { .weekend-glyph { animation: none; } }
+  .weekend .gather-grid { grid-template-columns: repeat(4, 1fr); }
+  .weekend .gather h3 { font-size: clamp(32px, 2.6vw, 42px); }
+  .gather-rite { grid-column: span 2; background: radial-gradient(ellipse at 85% 110%, rgba(224,110,4,0.28), transparent 60%), var(--void-2); }
+  .gather-rite::before { content: ''; position: absolute; left: 0; right: 0; top: 0; height: 2px; background: linear-gradient(90deg, var(--orange), var(--gilded), transparent); }
+  .gather-rite h3 { color: var(--gilded); }
+  .gather-rite p { color: var(--pebble); max-width: 44ch; }
   .align-facts { grid-template-columns: repeat(3, 1fr); }
-  @media (max-width: 980px) { .weekend .gather-grid { grid-template-columns: repeat(2, 1fr); } }
-  @media (max-width: 720px) { .weekend .gather-grid, .align-facts { grid-template-columns: 1fr; } }
+  @media (max-width: 980px) { .weekend .gather-grid { grid-template-columns: repeat(2, 1fr); } .gather-rite { grid-column: auto; } .weekend .gather:last-child { grid-column: span 2; } }
+  @media (max-width: 720px) { .weekend .gather-grid, .align-facts { grid-template-columns: 1fr; } .weekend .gather:last-child { grid-column: auto; } }
 </style>
 </head>
 <body>
@@ -113,7 +119,8 @@
       <div class="gather reveal r3"><span class="date">III</span><h3>Hiking &amp; Rucking</h3><p>Weighted miles on the GAP Trail and the trail out back.</p></div>
       <div class="gather reveal r1"><span class="date">IV</span><h3>Warhammer</h3><p>Painted armies, dice and a long game.</p></div>
       <div class="gather reveal r2"><span class="date">V</span><h3>Dry Fire &amp; Firearms</h3><p>Fundamentals, drills and safe handling.</p></div>
-      <div class="gather reveal r3"><span class="date">VI</span><h3>Steaks &amp; Cigars</h3><p>Fire-cooked steaks, then cigars outside under the trees.</p></div>
+      <div class="gather gather-rite reveal r3"><span class="date">VI</span><h3>The Naming Fire</h3><p>An abbreviated fire ceremony for the giving of Sacred Names.</p></div>
+      <div class="gather reveal r1"><span class="date">VII</span><h3>Steaks &amp; Cigars</h3><p>Fire-cooked steaks, then cigars outside under the trees.</p></div>
     </div>
   </div>
 </section>
